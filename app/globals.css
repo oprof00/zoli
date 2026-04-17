@@ -25,6 +25,11 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.rolamFelsor {
-  list-style-image: url('pipa.jpg');
+.home {
+  background: linear-gradient(rgba(14, 70, 107, 0.8), rgba(75, 102, 124, 0.8)), url('/bg.png');
+    background-position-x: 0%, 0%;
+    background-position-y: 0%, 0%;
+    background-size: auto, auto;
+  background-size: cover;
+  background-position: center;
 }
